@@ -1,4 +1,7 @@
-package com.example.employee_backend.model.entities;
+package com.example.ems.model;
 
-public class Department {
-}
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor
