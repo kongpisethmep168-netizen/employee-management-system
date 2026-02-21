@@ -35,3 +35,16 @@ out/
 
 ### VS Code ###
 .vscode/
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
